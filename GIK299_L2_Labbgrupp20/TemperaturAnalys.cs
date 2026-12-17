@@ -151,7 +151,7 @@ using System;
             {
                 if (temperaturer[i] > troskel)
                 {
-                    Console.WriteLine("Dag " + (i + 1) + " maj: " + temperaturer[i] + " grader");
+                    Console.WriteLine($"{i + 1} maj: {temperaturer[i]:F1} °C");
                     hittad = true;
                 }
             }
