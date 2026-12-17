@@ -34,7 +34,7 @@ using System;
             Console.WriteLine("\nTemperaturer i maj:");
             for (int i = 0; i < temperaturer.Length; i++)
             {
-                Console.WriteLine("Dag " + (i + 1) + " maj: " + temperaturer[i] + " grader");
+                Console.WriteLine($"{i + 1} maj: {temperaturer[i]:F1} °C");
             }
         }
 
@@ -65,7 +65,7 @@ using System;
                 }
             }
 
-            Console.WriteLine("\nHögsta temperatur: " + hogsta + " grader");
+            Console.WriteLine($"\nHögsta temperatur: {hogsta:F1} °C");
             Console.Write("Dag(ar): ");
 
             for (int i = 0; i < temperaturer.Length; i++)
@@ -91,7 +91,7 @@ using System;
                 }
             }
 
-            Console.WriteLine("\nLägsta temperatur: " + lagsta + " grader");
+            Console.WriteLine($"\nLägsta temperatur: {lagsta:F1} °C");
             Console.Write("Dag(ar): ");
 
             for (int i = 0; i < temperaturer.Length; i++)
