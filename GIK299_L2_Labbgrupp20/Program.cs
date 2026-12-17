@@ -1,9 +1,5 @@
 ﻿namespace GIK299_L2_Labbgrupp20;
 
-using System;
-
-namespace GIK299_L2_Labbgrupp20
-{
     class Program
     {
         static void Main(string[] args)
@@ -104,7 +100,8 @@ namespace GIK299_L2_Labbgrupp20
                         Console.WriteLine("Välj en siffra mellan 0 och 9.");
                         break;
                 }
-            }
+            } 
         }
     }
-}
+
+
