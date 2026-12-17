@@ -33,7 +33,7 @@
 
                     case "2":
                         double medel = analys.BeraknaMedel();
-                        Console.WriteLine("\nMedeltemperatur: " + medel + " grader");
+                        Console.WriteLine($"\nMedeltemperatur: {medel:F1} °C");
                         break;
 
                     case "3":
