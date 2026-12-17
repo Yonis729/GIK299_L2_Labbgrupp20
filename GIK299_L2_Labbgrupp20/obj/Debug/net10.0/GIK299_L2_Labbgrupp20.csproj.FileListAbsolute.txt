@@ -1,0 +1,15 @@
+/Users/yonis/Objektorienterad Fil/GIK299_L2_Labbgrupp20/GIK299_L2_Labbgrupp20/obj/Debug/net10.0/GIK299_L2_Labbgrupp20.GeneratedMSBuildEditorConfig.editorconfig
+/Users/yonis/Objektorienterad Fil/GIK299_L2_Labbgrupp20/GIK299_L2_Labbgrupp20/obj/Debug/net10.0/GIK299_L2_Labbgrupp20.AssemblyInfoInputs.cache
+/Users/yonis/Objektorienterad Fil/GIK299_L2_Labbgrupp20/GIK299_L2_Labbgrupp20/obj/Debug/net10.0/GIK299_L2_Labbgrupp20.AssemblyInfo.cs
+/Users/yonis/Objektorienterad Fil/GIK299_L2_Labbgrupp20/GIK299_L2_Labbgrupp20/obj/Debug/net10.0/GIK299_L2_Labbgrupp20.csproj.CoreCompileInputs.cache
+/Users/yonis/Objektorienterad Fil/GIK299_L2_Labbgrupp20/GIK299_L2_Labbgrupp20/obj/Debug/net10.0/GIK299_L2_Labbgrupp20.sourcelink.json
+/Users/yonis/Objektorienterad Fil/GIK299_L2_Labbgrupp20/GIK299_L2_Labbgrupp20/bin/Debug/net10.0/GIK299_L2_Labbgrupp20
+/Users/yonis/Objektorienterad Fil/GIK299_L2_Labbgrupp20/GIK299_L2_Labbgrupp20/bin/Debug/net10.0/GIK299_L2_Labbgrupp20.deps.json
+/Users/yonis/Objektorienterad Fil/GIK299_L2_Labbgrupp20/GIK299_L2_Labbgrupp20/bin/Debug/net10.0/GIK299_L2_Labbgrupp20.runtimeconfig.json
+/Users/yonis/Objektorienterad Fil/GIK299_L2_Labbgrupp20/GIK299_L2_Labbgrupp20/bin/Debug/net10.0/GIK299_L2_Labbgrupp20.dll
+/Users/yonis/Objektorienterad Fil/GIK299_L2_Labbgrupp20/GIK299_L2_Labbgrupp20/bin/Debug/net10.0/GIK299_L2_Labbgrupp20.pdb
+/Users/yonis/Objektorienterad Fil/GIK299_L2_Labbgrupp20/GIK299_L2_Labbgrupp20/obj/Debug/net10.0/GIK299_L2_Labbgrupp20.dll
+/Users/yonis/Objektorienterad Fil/GIK299_L2_Labbgrupp20/GIK299_L2_Labbgrupp20/obj/Debug/net10.0/refint/GIK299_L2_Labbgrupp20.dll
+/Users/yonis/Objektorienterad Fil/GIK299_L2_Labbgrupp20/GIK299_L2_Labbgrupp20/obj/Debug/net10.0/GIK299_L2_Labbgrupp20.pdb
+/Users/yonis/Objektorienterad Fil/GIK299_L2_Labbgrupp20/GIK299_L2_Labbgrupp20/obj/Debug/net10.0/GIK299_L2_Labbgrupp20.genruntimeconfig.cache
+/Users/yonis/Objektorienterad Fil/GIK299_L2_Labbgrupp20/GIK299_L2_Labbgrupp20/obj/Debug/net10.0/ref/GIK299_L2_Labbgrupp20.dll
