@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("GIK299_L2_Labbgrupp20")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8028be611998866bfbc3130db67a98a270858e37")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5fca5dc46447246a6f23704ed2d575146a5f7dc7")]
 [assembly: System.Reflection.AssemblyProductAttribute("GIK299_L2_Labbgrupp20")]
 [assembly: System.Reflection.AssemblyTitleAttribute("GIK299_L2_Labbgrupp20")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
