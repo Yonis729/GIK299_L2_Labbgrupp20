@@ -2,8 +2,7 @@ namespace GIK299_L2_Labbgrupp20;
 
 using System;
 
-namespace GIK299_L2_Labbgrupp20
-{
+
     public class TemperaturAnalys
     {
         // Array med 31 platser (index 0 = 1 maj, index 30 = 31 maj)
@@ -228,4 +227,3 @@ namespace GIK299_L2_Labbgrupp20
             }
         }
     }
-}
