@@ -97,7 +97,7 @@
                         break;
 
                     default:
-                        Console.WriteLine("Välj en siffra mellan 0 och 9.");
+                        Console.WriteLine($"Ogiltigt val: {val}. Välj en siffra mellan 0 och 9.");
                         break;
                 }
             } 
